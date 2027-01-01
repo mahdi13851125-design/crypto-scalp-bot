@@ -1,8 +1,8 @@
-name: Crypto Scalp Scanner
+name: Crypto Liquidity Scanner (L4 - 1H/4H)
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '2 * * * *'
   workflow_dispatch:
 
 jobs:
@@ -21,7 +21,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run Scalp Scanner
+      - name: Run L4 Liquidity Scanner
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
